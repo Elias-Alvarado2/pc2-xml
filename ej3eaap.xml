@@ -1,0 +1,48 @@
+<!--Eaap-->
+<!--figuras-->
+<figuras><!--abrimos la etiqueta figuras-->
+    <figuraPlana><!--abrimos la etiqueta figuraPlana-->
+        <nombre>cuadrado</nombre>
+        <lados>4</lados>
+    </figuraPlana>
+    <figuraPlana><!--abrimos la etiqueta figuraPlana-->
+        <nombre>triangulo</nombre><!--ponemos los datos de la figura y cerramos-->
+        <lados>3</lados>
+    </figuraPlana>
+    <figuraPlana><!--abrimos la etiqueta figuraPlana-->
+        <nombre>rectangulo</nombre><!--ponemos los datos de la figura y cerramos-->
+        <lados>4</lados>
+    </figuraPlana>
+    <figuraPlana><!--abrimos la etiqueta figuraPlana-->
+        <nombre>pentagono</nombre><!--ponemos los datos de la figura y cerramos-->
+        <lados>5</lados>
+    </figuraPlana>
+    <figuraPlana><!--abrimos la etiqueta figuraPlana-->
+        <nombre>hexagono</nombre><!--ponemos los datos de la figura y cerramos-->
+        <lados>6</lados>
+    </figuraPlana>
+    <figuraPlana><!--abrimos la etiqueta figuraPlana-->
+        <nombre>octogono</nombre><!--ponemos los datos de la figura y cerramos-->
+        <lados>8</lados>
+    </figuraPlana>
+    <figuraTridimensional><!--abrimos la etiqueta figuraTridimensional-->
+        <nombre>esfera</nombre><!--ponemos los datos de la figura y cerramos-->
+        <aristas>0</aristas>
+        <caras>1</caras>
+    </figuraTridimensional>
+    <figuraTridimensional><!--abrimos la etiqueta figuraTridimensional-->
+        <nombre>cono</nombre><!--ponemos los datos de la figura y cerramos-->
+        <aristas>1</aristas>
+        <caras>2</caras>
+    </figuraTridimensional>
+    <figuraTridimensional><!--abrimos la etiqueta figuraTridimensional-->
+        <nombre>cilindro</nombre><!--ponemos los datos de la figura y cerramos-->
+        <aristas>2</aristas>
+        <caras>3</caras>
+    </figuraTridimensional> 
+    <figuraTridimensional><!--abrimos la etiqueta figuraTridimensional-->
+        <nombre>cubo</nombre><!--ponemos los datos de la figura y cerramos-->
+        <aristas>12</aristas>
+        <caras>6</caras>
+    </figuraTridimensional>
+</figuras>

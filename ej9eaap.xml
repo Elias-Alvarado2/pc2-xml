@@ -1,0 +1,49 @@
+<!--PEDIDO ELECTRODOMESTICOS-->
+<!--EAAP-->
+<pedido numero="P-004" fecha="18/07/2026" prioridad="media"><!--Elemento raiz contiene la informacion del pedido-->
+        <!--Informacion del cliente que realizo el pedido-->
+    <cliente>
+        <Nombre>Ricardo</Nombre>
+        <apellido>Morales Diaz</apellido>
+    </cliente>
+      <!--direccion a la que se enviara el pedido -->
+    <direccionenvio>
+        <calle>3a Avenida</calle>
+        <numero>7-55</numero>
+        <zona>2</zona>
+        <ciudad>Mixco</ciudad>
+        <codigoPostal>01057</codigoPostal>
+          <!--Persona autorizada para recibir los productos-->
+        <receptor>Elias Alvarado</receptor>
+    </direccionenvio>
+        <!--Direccion utilizada para ralizar la factura-->
+    <direccionfacturacion>
+        <calle>8a calle</calle>
+        <numero>10-22</numero>
+        <zona>1</zona>
+        <ciudad>Mixco</ciudad>
+        <codigoPostal>01057</codigoPostal>
+    </direccionfacturacion>
+        <!--Lista de los productos solicitados-->
+    <productos>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="REF-140G" cantidad="1">
+            <nombre>Refrigerador</nombre>
+            <caracteristicas>
+                <capacidad>14 pies³</capacidad>
+                <color>gris</color>
+            </caracteristicas>
+            <precio moneda="GTQ">4850.00</precio>
+        </producto>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="MIC-1000" cantidad="1">
+            <nombre>Microondas</nombre>
+            <caracteristicas>
+                <potencia>1000W</potencia>
+                <color>negro</color>
+            </caracteristicas>
+        </producto>
+    </productos>
+      <!--informacion adicional proporcionada por el cliente-->
+    <observaciones>La entrega debe realizarse por la mañana</observaciones>
+</pedido>

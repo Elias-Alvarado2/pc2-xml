@@ -1,0 +1,50 @@
+<!--PEDIDO MUEBLES-->
+<!--EAAP-->
+<pedido numero="P-003" fecha="02/06/2026" prioridad="alta"><!--Elemento raiz contiene la informacion del pedido-->
+        <!--Informacion del cliente que realizo el pedido-->
+    <cliente>
+        <nombre>Maria Fernanda</nombre>
+        <apellido>Lopez Castillo</apellido>     
+    </cliente>
+      <!--direccion a la que se enviara el pedido -->
+    <direccionenvio>
+        <calle>20 calle</calle>
+        <numero>5-60</numero>
+        <zona>10</zona>
+        <ciudad>Guatemala</ciudad>
+        <codigoPostal>01010</codigoPostal>
+          <!--Persona autorizada para recibir los productos-->
+        <receptor>Elias Alvarado</receptor>
+    </direccionenvio>
+        <!--Direccion utilizada para ralizar la factura-->
+    <direccionfacturacion>
+        <calle>Avenidad Petapa</calle>
+        <numero>35-10</numero>
+        <zona>12</zona>
+        <ciudad>Guatemala</ciudad>
+        <codigoPostal>01012</codigoPostal>
+    </direccionfacturacion>
+        <!--Lista de los productos solicitados-->
+    <productos>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="ESC-440" cantidad="1">
+            <nombre>Escritorio</nombre>
+            <caracteristicas>
+                <material>madera</material>
+                <color>cafe</color>
+            </caracteristicas>
+            <precio moneda="GTQ">1250.00</precio>
+        </producto>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="SIL-220" cantidad="4">
+            <nombre>Silla</nombre>
+            <caracteristicas>
+                <material>madera y tela</material>
+                <color>negro</color>
+            </caracteristicas>
+            <precio moneda="GTQ">375.00</precio>
+        </producto>
+    </productos>
+      <!--informacion adicional proporcionada por el cliente-->
+    <observaciones>Revisar que el equipo a entregar este en excelentes condiciones</observaciones>
+</pedido>

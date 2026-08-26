@@ -1,0 +1,57 @@
+<!--FERRETERIA-->
+<!--EAAP-->
+<pedido numero="p-002" fecha="12/03/2026" prioridad="baja"><!--Elemento raiz contiene la informacion del pedido-->
+       <!--Informacion del cliente que realizo el pedido-->
+     <cliente>
+        <nombre>Jose Antonio</nombre>
+        <apellido>Garcia Soto</apellido>
+    </cliente>
+      <!--direccion a la que se enviara el pedido -->
+    <direccionenvio>
+        <calle>4a calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Escuintla</ciudad>
+        <codigoPostal>05001</codigoPostal>
+          <!--Persona autorizada para recibir los productos-->
+        <receptor>Elias Alvarado</receptor>
+    </direccionenvio>
+        <!--Direccion utilizada para ralizar la factura-->
+    <direccionfacturacion>
+        <calle>4a calle</calle>
+        <numero>16-42</numero>
+        <zona>3</zona>
+        <ciudad>Escuintla</ciudad>
+        <codigoPostal>05001</codigoPostal>
+    </direccionfacturacion>
+        <!--Lista de los productos solicitados-->
+    <productos>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="CEM-425" cantidad="5">
+            <nombre>Cemento</nombre>
+            <caracteristicas>
+                <peso> 42.5kg</peso>
+            </caracteristicas>
+            <precio moneda="GTQ">82.50</precio>
+        </producto>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="PVC-050" cantidad="10">
+            <nombre>Tubo PVC</nombre>
+            <caracteristicas>
+                <diametro>0.5 inch</diametro>   
+            </caracteristicas>
+            <precio moneda="GTQ">18.90</precio>
+        </producto>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="TAL-E500" cantidad="1">
+            <nombre>Taladro</nombre>
+            <caracteristicas>
+                <potencia>500W</potencia>
+                <alimentacion>Electrica</alimentacion>
+            </caracteristicas>
+            <precio moneda="GTQ">650.00</precio>    
+        </producto>
+    </productos> 
+      <!--informacion adicional proporcionada por el cliente-->
+    <observaciones>El pedido debe entregarse para el proximo sabado</observaciones>
+</pedido>

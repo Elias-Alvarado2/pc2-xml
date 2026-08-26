@@ -1,0 +1,14 @@
+<!--Eaap-->
+<!--triangulos-->
+<triangulos><!--abrimos la etiqueta triangulos-->
+    <triangulo base="7" altura="5"/><!--creamos los triangulos-->
+    <triangulo base="10" altura="8"/>
+    <triangulo base="12" altura="6"/>
+    <triangulo base="15" altura="10"/>
+    <triangulo base="20" altura="12"/>
+    <triangulo base="25" altura="15"/>
+    <triangulo base="30" altura="20"/>
+    <triangulo base="35" altura="25"/>
+    <triangulo base="40" altura="30"/>
+    <triangulo base="45" altura="35"/>
+</triangulos><!--cerramos triangulos-->

@@ -1,0 +1,14 @@
+<!--Eaap-->
+<!--numeros-->
+<numeros><!--abrimos la etiuqeta numeros-->
+    <numero letra1="u" letra2="n" letra3="o">1</numero><!--ponemos cada numero con sus respectivas letras-->
+    <numero letra1="d" letra2="o" letra3="s">2</numero>
+    <numero letra1="t" letra2="r" letra3="e" letra4="s">3</numero>
+    <numero letra1="d" letra2="o" letra3="s">2</numero>
+    <numero letra1="c" letra2="i" letra3="n" letra4="c" letra5="o">5</numero>
+    <numero letra1="s" letra2="e" letra3="i" letra4="s">6</numero>
+    <numero letra1="s" letra2="i" letra3="e" letra4="t" letra5="e">7</numero>
+    <numero letra1="o" letra2="c" letra3="h" letra4="o">8</numero>
+    <numero letra1="n" letra2="i" letra3="e" letra4="v" letra5="e">9</numero>
+    <numero letra1="d" letra2="i" letra3="e" letra4="z">10</numero>
+</numeros><!--cerramos numeros-->

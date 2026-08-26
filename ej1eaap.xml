@@ -1,0 +1,35 @@
+<!--EAAP-->
+<!--listado de 10 fruta-->
+<!--abrimos la etiquta frutas-->
+<frutas>
+    <fruta><!--Abrimos la etiqueta fruta y ponemos todas las frutas-->
+        <nombre>Cereza</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>naranja</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>platano</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>pera</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>manzana</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>kiwi</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>fresa</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>mango</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>sandia</nombre>
+    </fruta><!--cerramos etiqueta-->
+    <fruta>
+        <nombre>melon</nombre>
+    </fruta><!--cerramos etiqueta-->
+</frutas>

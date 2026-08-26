@@ -1,0 +1,41 @@
+<!--PEDIDO JARDINERIA-->
+<!--EAAP-->
+<pedido numero="P-005" fecha="15/9/2011" prioridad="Urgente"><!--Elemento raiz contiene la informacion del pedido-->
+        <!--Informacion del cliente que realizo el pedido-->
+    
+    <cliente>
+        <nombre>Roberto</nombre>
+        <apellido>Movilla</apellido>
+    </cliente>
+      <!--direccion a la que se enviara el pedido -->
+    <direccionenvio>
+        <calle>Plaza de la duquesa</calle>
+        <numero>12</numero>
+        <ciudad>Albacete</ciudad>
+        <codigoPostal>05020</codigoPostal>
+          <!--Persona autorizada para recibir los productos-->
+        <receptor>Elías Alvarado</receptor>
+    </direccionenvio>
+        <!--Direccion utilizada para ralizar la factura-->
+    <direccionfacturacion>
+        <calle>General Ricardos</calle>
+        <numero>56</numero>
+        <ciudad>Madrid</ciudad>
+        <codigoPostal>28055</codigoPostal>
+    </direccionfacturacion>
+        <!--Lista de los productos solicitados-->
+    <productos>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="872-AA" cantidad="1">
+            <nombre>Cortadora de cesped</nombre>
+            <precio moneda="EUR">148.95</precio>
+        </producto>
+          <!--ponemos los datos generales del producto-->
+        <producto codigo="926-FH" cantidad="3">
+            <nombre>Podadora de cesped</nombre>
+            <precio moneda="EUR">7.98</precio>
+        </producto>
+    </productos>
+      <!--informacion adicional proporcionada por el cliente-->
+    <observaciones>No se sabe si la cortadora es o no electrica</observaciones>
+</pedido>

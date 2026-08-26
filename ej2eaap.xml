@@ -1,0 +1,22 @@
+<!--Eaap-->
+<!--vehiculos-->
+<!--Abrimos la etiqueta vehiculos-->
+<vehiculos>
+    <!--abrimos las etiquetas con cada tipo de vehiculo y ponemos vehiculos de el respectivo tipo-->
+    <terrestres>
+        <vehiculo>bicicleta</vehiculo><!--ponemos todos los vehiculos-->
+         <vehiculo>coche</vehiculo>
+         <vehiculo>tractor</vehiculo>
+         <vehiculo>moto</vehiculo>
+    </terrestres><!--cerramos etiqueta-->
+    <acuaticos>
+        <vehiculo>canoa</vehiculo><!--ponemos todos los vehiculos-->
+        <vehiculo>submarino</vehiculo>
+        <vehiculo>barco</vehiculo>
+        <vehiculo>lancha</vehiculo>
+    </acuaticos><!--cerramos etiqueta-->
+    <aereos>
+        <vehiculo>avioneta</vehiculo><!--ponemos todos los vehiculos-->
+        <vehiculo>helicoptero</vehiculo>
+    </aereos><!--cerramos etiqueta-->
+</vehiculos>
